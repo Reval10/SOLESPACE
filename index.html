@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SOLESPACE | Premium Sneakers</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            SOLE<span>SPACE.</span>
+        </a>
+
+        <nav class="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#products">Collection</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-right">
+            <a href="#products" class="cart">
+                Bag
+                <span class="cart-count" id="cart-count">0</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Buka menu">
+                ☰
+            </button>
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                THE NEW BALANCE COLLECTION
+            </p>
+
+            <h1>
+                STEP INTO<br>
+                YOUR <span>STYLE.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover the perfect balance of comfort,
+                quality, and timeless sneaker style.
+            </p>
+
+            <a href="#products" class="btn-primary">
+                Explore Collection ↗
+            </a>
+
+            <div class="hero-note">
+                <span>01</span>
+                <span>PREMIUM SNEAKER EXPERIENCE</span>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="assets/images/nb.k.png"
+                alt="New Balance Collection">
+
+            <div class="image-label">
+                <span>FEATURED COLLECTION</span>
+                <strong>NEW BALANCE</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BRAND INFORMATION -->
+    <section class="brand-info">
+
+        <div>PREMIUM QUALITY</div>
+        <span>✦</span>
+
+        <div>TIMELESS DESIGN</div>
+        <span>✦</span>
+
+        <div>EVERYDAY COMFORT</div>
+        <span>✦</span>
+
+        <div>SNEAKER CULTURE</div>
+
+    </section>
+
+    <!-- PRODUCT COLLECTION -->
+    <section class="products-section" id="products">
+
+        <div class="section-heading">
+
+            <div>
+                <p class="eyebrow">OUR SELECTION</p>
+                <h2>Trending <span>Sneakers.</span></h2>
+            </div>
+
+            <p class="section-description">
+                Find your favorite sneakers and express
+                your own style with SOLESPACE.
+            </p>
+
+        </div>
+
+        <div class="product-grid">
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <span class="product-tag">BEST SELLER</span>
+
+                    <img src="assets/images/nb.k.png"
+                        alt="New Balance 530">
+
+                    <button class="add-cart"
+                        onclick="addToCart('New Balance 530')">
+                        + Add to Bag
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <div>
+                        <h3>New Balance 530</h3>
+                        <p>Classic Running Series</p>
+                    </div>
+
+                    <strong>Rp 1.499.000</strong>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <span class="product-tag">POPULAR</span>
+
+                    <img src="assets/images/nb.k.png"
+                        alt="New Balance 2002R">
+
+                    <button class="add-cart"
+                        onclick="addToCart('New Balance 2002R')">
+                        + Add to Bag
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <div>
+                        <h3>New Balance 2002R</h3>
+                        <p>Premium Lifestyle</p>
+                    </div>
+
+                    <strong>Rp 1.899.000</strong>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <span class="product-tag">NEW ARRIVAL</span>
+
+                    <img src="assets/images/nb.k.png"
+                        alt="New Balance 9060">
+
+                    <button class="add-cart"
+                        onclick="addToCart('New Balance 9060')">
+                        + Add to Bag
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <div>
+                        <h3>New Balance 9060</h3>
+                        <p>Modern Streetwear</p>
+                    </div>
+
+                    <strong>Rp 2.299.000</strong>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <span class="product-tag">CLASSIC</span>
+
+                    <img src="assets/images/nb.k.png"
+                        alt="New Balance 574">
+
+                    <button class="add-cart"
+                        onclick="addToCart('New Balance 574')">
+                        + Add to Bag
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <div>
+                        <h3>New Balance 574</h3>
+                        <p>Original Classic</p>
+                    </div>
+
+                    <strong>Rp 1.299.000</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+
+            <p class="eyebrow">ABOUT SOLESPACE</p>
+
+            <h2>
+                More Than Shoes.<br>
+                <span>It's Your Identity.</span>
+            </h2>
+
+            <p>
+                SOLESPACE hadir sebagai destinasi sneakers
+                bagi mereka yang menghargai kenyamanan,
+                kualitas, dan gaya.
+
+                Temukan koleksi New Balance yang sesuai
+                dengan karakter dan gaya Anda.
+            </p>
+
+            <a href="#products" class="btn-dark">
+                Discover More ↗
+            </a>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="assets/images/nb.k.png"
+                alt="SOLESPACE Sneaker Collection">
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+
+        <p class="eyebrow">LET'S CONNECT</p>
+
+        <h2>Have Questions?</h2>
+
+        <p>
+            We are ready to help you find your
+            perfect sneakers.
+        </p>
+
+        <a href="https://wa.me/6281234567890"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary">
+            Contact Us ↗
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            SOLE<span>SPACE.</span>
+        </a>
+
+        <p>Premium Sneakers. Timeless Style.</p>
+
+        <p class="copyright">
+            © 2026 SOLESPACE. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
